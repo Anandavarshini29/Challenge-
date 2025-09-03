@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Foodie - Order Your Favorite Food</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #fffaf0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6b6b;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 40px;
+      background: #fff0f0;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h2 {
+      font-size: 3em;
+      color: #ff4d4d;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    .hero-text button {
+      padding: 12px 25px;
+      font-size: 1em;
+      background-color: #ff6b6b;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero-img img {
+      width: 400px;
+      border-radius: 15px;
+    }
+
+    .section {
+      padding: 40px;
+    }
+
+    .section h3 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .categories, .popular-dishes {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ffecec;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Foodie</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Delicious Food Delivered Fast</h2>
+      <p>Explore a wide range of cuisines and get your favorites delivered right to your door.</p>
+      <button>Order Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Delicious Food">
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Categories</h3>
+    <div class="categories">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606755962771-45c3d4b1c5c5" alt="Pizza">
+        <p>Pizza</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Burgers">
+        <p>Burgers</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512058564366-c9e2fba7c2ae" alt="Sushi">
+        <p>Sushi</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Desserts">
+        <p>Desserts</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Popular Dishes</h3>
+    <div class="popular-dishes">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177521-42926d6dc0a9" alt="Cheese Pizza">
+        <p>Cheese Pizza</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Veggie Burger">
+        <p>Veggie Burger</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Chocolate Cake">
+        <p>Chocolate Cake</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Foodie App. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
